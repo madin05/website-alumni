@@ -269,7 +269,7 @@ export const LoginPage: React.FC = () => {
 
           {/* Helpdesk & Info */}
           <div className="shrink-0 pt-4 border-t border-slate-100 space-y-3 text-center">
-            {/* 1-Click Demo Shortcut */}
+            {/* 1-Click Demo Shortcut
             <div className="flex flex-wrap items-center justify-center gap-2 text-xs">
               <button
                 type="button"
@@ -285,7 +285,7 @@ export const LoginPage: React.FC = () => {
               >
                 Admin BKK
               </button>
-            </div>
+            </div> */}
 
             {/* WA Helpdesk Link */}
             <p className="text-xs text-slate-500">

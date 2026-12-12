@@ -8,6 +8,7 @@ import {
   ChevronDown,
   Download,
   BookOpen,
+  PlayCircleIcon,
 } from "lucide-react";
 import { UserAvatar } from "@/components/ui/UserAvatar";
 import { ConfirmModal } from "@/components/ui/ConfirmModal";
@@ -79,6 +80,10 @@ export const DashboardHeader: React.FC<DashboardHeaderProps> = ({
   const guidePdfUrl = isAdmin
     ? `${import.meta.env.BASE_URL}Buku_Panduan_Dashboard_Admin.pdf?v=2`
     : `${import.meta.env.BASE_URL}Buku_Panduan_Dashboard_User.pdf?v=2`;
+
+  const guideVideoUrl = isAdmin
+    ? "https://youtu.be/cSRUhmCqvLo"
+    : "https://youtu.be/0KhEkn8Tlys";
 
   const guidePdfFileName = isAdmin
     ? "Buku_Panduan_Dashboard_Admin.pdf"
@@ -153,6 +158,18 @@ export const DashboardHeader: React.FC<DashboardHeaderProps> = ({
       {/* Right Area: Guide Download, Mail Notification & Profile Circle */}
       <div className="flex items-center gap-2 sm:gap-3">
         {/* Tombol Unduh Buku Panduan */}
+        <a
+          href={guideVideoUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs font-semibold text-[#0d2346] border border-slate-200/90 cursor-pointer shadow-2xs"
+          title="Tonton Video Panduan"
+          aria-label="Tonton Video Panduan"
+        >
+          <PlayCircleIcon className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-blue-900 shrink-0" />
+          <span className="tracking-tight">Video Panduan</span>
+        </a>
+
         <a
           href={guidePdfUrl}
           download={guidePdfFileName}
