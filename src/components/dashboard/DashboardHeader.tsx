@@ -82,7 +82,7 @@ export const DashboardHeader: React.FC<DashboardHeaderProps> = ({
     : `${import.meta.env.BASE_URL}Buku_Panduan_Dashboard_User.pdf?v=3`;
 
   const guideVideoUrl = isAdmin
-    ? "https://youtu.be/wqzwzb3YT2w"
+    ? "https://drive.google.com/file/d/1vzH6YXki6c0S8FHeStwPdlZjy8gxF0rZ/view?usp=drive_link"
     : "https://youtu.be/0KhEkn8Tlys";
 
   const guidePdfFileName = isAdmin
