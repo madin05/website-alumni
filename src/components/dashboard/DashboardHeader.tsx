@@ -78,11 +78,11 @@ export const DashboardHeader: React.FC<DashboardHeaderProps> = ({
   const isAdmin = user?.role === "admin_bkk";
 
   const guidePdfUrl = isAdmin
-    ? `${import.meta.env.BASE_URL}Buku_Panduan_Dashboard_Admin.pdf?v=2`
-    : `${import.meta.env.BASE_URL}Buku_Panduan_Dashboard_User.pdf?v=2`;
+    ? `${import.meta.env.BASE_URL}Buku_Panduan_Dashboard_Admin.pdf?v=3`
+    : `${import.meta.env.BASE_URL}Buku_Panduan_Dashboard_User.pdf?v=3`;
 
   const guideVideoUrl = isAdmin
-    ? "https://youtu.be/cSRUhmCqvLo"
+    ? "https://youtu.be/wqzwzb3YT2w"
     : "https://youtu.be/0KhEkn8Tlys";
 
   const guidePdfFileName = isAdmin
